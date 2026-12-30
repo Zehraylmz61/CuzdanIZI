@@ -1,4 +1,4 @@
-# FinTrack AI
+# CuzdanIZI
 
 ## GitHub'dan indirip çalıştırma
 
