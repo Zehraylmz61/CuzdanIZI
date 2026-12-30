@@ -1,0 +1,13 @@
+# Önce docker compose build app ile taban imajını oluşturun.
+# docker compose -f compose.yaml -f compose.semantic.yaml up -d --build app
+services:
+  app:
+    image: fintrack-ml:local
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+    command: [uvicorn, api.main:app, --host, 0.0.0.0, --port, "8000"]
+    environment:
+      RAG_BACKEND: semantic
+    volumes:
+      - hf-cache:/home/fintrack/.cache/huggingface

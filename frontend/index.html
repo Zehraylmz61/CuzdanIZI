@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#290109"><meta name="description" content="Türkçe fişlerini ürün bazında sınıflandır, harcamalarını takip et ve belgelerinle konuş.">
+  <title>CüzdanİZİ · Harcamalarına bir bakış</title>
+  <link rel="icon" type="image/png" href="/static/assets/cuzdanizi-mark.png">
+  <link rel="stylesheet" href="/static/style.css?v=20261129-cuzdanizi"><link rel="stylesheet" href="/static/theme.css?v=20261129-assistant-center"><script src="/static/app.js?v=20261129-month-filter" defer></script>
+</head>
+<body class="auth-active">
+  <section id="auth-view" class="auth-view" aria-label="CüzdanİZİ hesabı">
+    <div class="auth-story">
+      <a class="brand" href="/" aria-label="CüzdanİZİ ana sayfa"><span class="brandmark"><img src="/static/assets/cuzdanizi-mark.png" alt="" width="54" height="54"></span><span class="brand-name">CüzdanİZİ</span></a>
+      <div class="auth-story-copy"><h1>Harcamalarının izini sür, bütçeni yönet<span>.</span></h1><p>Fişlerini düzenle, harcamalarını takip et.</p><div class="auth-benefits"><span>01 <strong>Fişlerini tek yerde tut</strong></span><span>02 <strong>Harcamalarını kategorilere ayır</strong></span><span>03 <strong>Bütçene daha yakından bak</strong></span></div></div>
+      <p class="auth-story-footer">CüzdanİZİ · Harcamalarına daha net bir bakış.</p>
+    </div>
+    <div class="auth-panel">
+      <p id="auth-loading" role="status">Oturum kontrol ediliyor…</p>
+      <div id="auth-content" hidden>
+        <div class="eyebrow">KİŞİSEL FİNANS ASİSTANIN</div><h2 id="auth-title">Tekrar hoş geldin.</h2><p id="auth-subtitle">Harcamalarına kaldığın yerden devam et.</p>
+        <div class="auth-tabs" role="group" aria-label="Hesap işlemi"><button type="button" id="login-tab" class="selected" aria-pressed="true">Giriş yap</button><button type="button" id="register-tab" aria-pressed="false">Kaydol</button></div>
+        <form id="auth-form">
+          <label id="auth-name-label" hidden>Ad soyad<input id="auth-name" name="name" autocomplete="name" minlength="2" maxlength="80"></label>
+          <label>E-posta adresi<input id="auth-email" name="email" type="email" autocomplete="username" required maxlength="254" placeholder="ornek@eposta.com"></label>
+          <label for="auth-password">Şifre</label><div class="password-field"><input id="auth-password" name="password" type="password" autocomplete="current-password" required minlength="8" maxlength="128" aria-describedby="auth-password-hint"><button id="toggle-password" type="button" aria-controls="auth-password" aria-pressed="false">Göster</button></div>
+          <small id="auth-password-hint">En az 8 karakter.</small>
+          <label id="auth-confirm-label" hidden>Şifreyi tekrar gir<input id="auth-confirm" name="confirm-password" type="password" autocomplete="new-password" minlength="8" maxlength="128"></label>
+          <p id="auth-error" role="alert" hidden></p><button type="submit" id="auth-submit" class="primary">Giriş yap</button>
+        </form>
+        <p class="auth-privacy">Fişlerin ve harcamaların yalnızca kendi hesabında görünür.</p>
+      </div>
+    </div>
+  </section>
+  <div id="app-shell" hidden>
+  <button type="button" id="sidebar-backdrop" class="sidebar-backdrop" aria-label="Menüyü kapat" tabindex="-1" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="Çalışma alanı menüsü">
+    <div class="sidebar-header"><a class="brand" href="/" aria-label="CüzdanİZİ ana sayfa"><span class="brandmark"><img src="/static/assets/cuzdanizi-mark.png" alt="" width="50" height="50"></span><span class="brand-name">CüzdanİZİ</span></a><button type="button" class="sidebar-close" id="sidebar-close" aria-label="Menüyü kapat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div class="workspace"><span class="avatar" id="user-avatar">K</span><div><strong id="user-name">Kişisel alanın</strong></div></div>
+    <div class="navlabel">ÇALIŞMA ALANI</div>
+    <nav aria-label="Ana menü">
+      <button class="nav active" data-view="overview" aria-label="Genel bakış" title="Genel bakış" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span class="nav-label">Genel bakış</span></button>
+      <button class="nav" data-view="expenses" aria-label="Harcamalar" title="Harcamalar"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="M9 8h6M9 12h6"/></svg><span class="nav-label">Harcamalar</span></button>
+      <button class="nav" data-view="assistant" aria-label="Finans asistanı" title="Finans asistanı"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H8l-5 3V11.5A7.5 7.5 0 0 1 10.5 4"/><path d="m17 2 1.3 3.7L22 7l-3.7 1.3L17 12l-1.3-3.7L12 7l3.7-1.3L17 2Z"/></svg><span class="nav-label">Finans asistanı</span></button>
+    </nav>
+    <div class="sidebar-note"><strong>Her fiş bir iz, her iz bir kontrol.</strong><p>Fişlerini ekle. Harcamalarının nereye gittiğini birlikte keşfedelim.</p></div>
+    <div class="local"><span></span> Yerel çalışma alanı<small>Belgelerin bu cihazda saklanır.</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="topbar-start"><button type="button" id="sidebar-toggle" class="sidebar-toggle" aria-controls="sidebar" aria-expanded="true" aria-label="Menüyü daralt" title="Menüyü daralt"><svg class="sidebar-panel-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16m7-11-3 3 3 3"/></svg><svg class="sidebar-menu-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><span class="breadcrumb-label">Kişisel finans <span class="breadcrumb-slash">/</span> <strong id="breadcrumb">Genel bakış</strong></span></div><div class="account-actions"><span class="date" id="today"></span><button type="button" class="secondary" id="logout-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4m6-13 5 5-5 5m-7-5h12"/></svg>Çıkış yap</button></div></header>
+    <div class="content">
+      <section id="view-overview" class="view">
+        <div class="page-heading"><div><h1>Harcamalarına bir bakış<span>.</span></h1></div><button class="primary" data-open-upload><span>＋</span> Fiş / fatura ekle</button></div>
+        <div class="filterbar"><span class="sectionlabel">Harcama özeti</span><label class="sr-only" for="period">Dönem</label><select id="period"><option value="all">Tüm zamanlar</option><option value="current">Bu ay</option><option value="previous">Geçen ay</option><optgroup id="period-months" label="Aylar"><option value="month-01">Ocak</option><option value="month-02">Şubat</option><option value="month-03">Mart</option><option value="month-04">Nisan</option><option value="month-05">Mayıs</option><option value="month-06">Haziran</option><option value="month-07">Temmuz</option><option value="month-08">Ağustos</option><option value="month-09">Eylül</option><option value="month-10">Ekim</option><option value="month-11">Kasım</option><option value="month-12">Aralık</option></optgroup></select></div>
+        <div class="stats"><article class="stat"><div>Toplam harcama <span>₺</span></div><strong id="total">₺0,00</strong><small id="period-caption">Kayıtlı tüm kalemler</small></article><article class="stat"><div>Kaydedilen belge <span>▤</span></div><strong id="doc-count">0</strong><small id="item-count">0 harcama kalemi</small></article><article class="stat"><div>En çok harcanan <span>◷</span></div><strong class="stat-category" id="top-category">Henüz kayıt yok</strong><small id="top-amount">İlk fişinle başlayalım</small></article><article class="stat"><div>İncelenecek harcama <span>⌁</span></div><strong id="anomaly-count">0</strong><small id="anomaly-caption">Geçmişe göre olağan dışı kalemler</small></article></div>
+        <div class="charts"><article class="card"><div class="card-heading"><h2>Kategori dağılımı</h2><span class="muted">Tutar bazında</span></div><div id="category-chart" class="category-chart"></div></article><article class="card"><div class="card-heading"><h2>Aylık harcamalar</h2><span class="muted">TRY</span></div><div id="monthly-chart" class="monthly-chart"></div></article></div>
+        <article class="card"><div class="card-heading"><div><h2>Son harcamalar</h2><p>Fişlerindeki ürünler, kendi kategorilerinde.</p></div><button class="text-button" data-go="expenses">Tümünü gör</button></div><div id="recent-table" class="table-wrap"></div></article>
+        <div class="hint"><span>✧</span><div><strong>Bir fişte birden fazla kategori olabilir.</strong><p>Meyve suyu Gıda, deterjan Ev ve temizlik. CüzdanİZİ harcamalarını ürün bazında ayırır.</p></div><button class="text-button" data-go="assistant">Asistana sor</button></div>
+      </section>
+      <section id="view-expenses" class="view" hidden>
+        <div class="page-heading"><div><h1>Harcamaların<span>.</span></h1></div><button class="primary" data-open-upload>＋ Harcama ekle</button></div>
+        <article class="card"><div class="expense-filters"><label>Harcama ara<input id="expense-search" placeholder="Ürün veya işletme adı"></label><label>Kategori<select id="category-filter"><option value="">Tüm kategoriler</option></select></label></div><div id="expense-table" class="table-wrap"></div></article>
+      </section>
+      <section id="view-assistant" class="view" hidden>
+        <div class="page-heading"><div><h1>Finans asistanın<span>.</span></h1></div></div>
+        <article class="card chat-card"><div id="chat-log" aria-live="polite"><div class="chat-welcome"><span>✧</span><h2>Harcamalarını birlikte anlayalım.</h2><p>Bir soru sor; kayıtlarını hesaplayıp ilgili belgeleri bulayım.</p></div></div><div class="suggestions"><button>Bu ay en çok hangi kategoride harcama yaptım?</button><button>Geçen aya göre market harcamalarım ne kadar arttı?</button><button>Normalden yüksek harcamalarım var mı?</button><button>Meyve suyu hangi kategoride?</button></div><form id="chat-form"><label class="sr-only" for="question">Finans sorunuz</label><input id="question" required minlength="3" maxlength="1500" placeholder="Harcamaların hakkında bir soru sor…"><button class="primary" type="submit">Sor</button></form></article>
+      </section>
+      <section id="view-experiments" class="view" hidden>
+        <div class="page-heading"><div><div class="eyebrow">ÖLÇÜLEBİLİR YAPAY ZEKÂ</div><h1>Model laboratuvarı<span>.</span></h1><p>Eğitilen modeller, gerçek deney çıktıları ve veri kaynakları.</p></div><button class="secondary" id="refresh-reports">Sonuçları yenile</button></div>
+        <div id="experiments-content"></div>
+      </section>
+    </div>
+  </main>
+  </div>
+  <dialog id="upload-dialog"><div class="dialog-heading"><div><span class="eyebrow">YENİ BELGE</span><h2>Fişini ekle, kalemleri kontrol et.</h2></div><button class="icon-button" data-close="upload-dialog" aria-label="Kapat">×</button></div>
+    <div id="upload-inputs"><label class="dropzone" for="receipt-file"><span>▤</span><strong>Fiş veya fatura seç</strong><small>PNG, JPEG, WEBP, PDF veya TXT · en fazla 12 MB</small><input id="receipt-file" type="file" accept=".png,.jpg,.jpeg,.webp,.pdf,.txt"></label><details><summary>Fiş metnini yapıştır</summary><label class="sr-only" for="receipt-text">Fiş metni</label><textarea id="receipt-text" rows="7" placeholder="İşletme adı&#10;24.11.2026&#10;MEYVE SUYU %1 *39,90&#10;TOPLAM 39,90"></textarea><button class="secondary" id="parse-text">Metni analiz et</button></details><div class="upload-alternatives"><button class="text-button" id="sample-receipt">Örnek fişi dene</button><button class="text-button" id="manual-entry">Elle harcama gir</button></div></div>
+    <form id="confirm-form" hidden>
+      <div class="form-grid"><label>İşletme<input id="receipt-merchant" required maxlength="200"></label><label>Belge tarihi<input id="receipt-date" type="date" required></label></div>
+      <div id="receipt-warnings" role="status"></div>
+      <details id="ocr-region-details" hidden><summary>Yeniden okunan satırlar</summary><ul id="ocr-region-lines"></ul></details>
+      <details id="ocr-layout-details" hidden><summary>Satır eşleştirme kontrolü</summary><ul id="ocr-layout-lines"></ul></details>
+      <details id="excluded-details" hidden><summary>Ürün olarak alınmayan satırlar</summary><ul id="excluded-lines"></ul></details>
+      <details><summary>Okunan metni gör ve düzelt</summary><label for="ocr-edit-text">Eksik ürün veya hatalı okunan tutarı burada düzeltebilirsin. Uzun satırları yatay kaydırabilirsin.</label><textarea id="ocr-edit-text" rows="9" maxlength="100000" wrap="off"></textarea><button type="button" class="secondary" id="reparse-ocr">Düzeltilmiş metni tekrar analiz et</button></details>
+      <div class="editor-header"><strong>Ürün kalemleri</strong><span>Açıklama · kategori · satır toplamı</span></div><div id="receipt-items"></div><button type="button" class="text-button" id="add-item">＋ Kalem ekle</button>
+      <div class="receipt-total"><span>Kaydedilecek toplam</span><strong id="preview-total">₺0,00</strong></div><label class="checkbox" id="mismatch-label" hidden><input type="checkbox" id="accept-mismatch">Belge toplamıyla farkı kontrol ettim, bu tutarları kaydet.</label>
+      <p class="muted">Belirsiz ürünlerde kategori seçilmez. Ürün açıklamasını, kategori ve satır toplamlarını kontrol et.</p>
+      <label class="checkbox"><input type="checkbox" id="remember-products">Düzelttiğim ürün adlarını bu işletme için hatırla.</label>
+      <div class="dialog-actions"><button class="secondary" type="button" id="reset-upload">Başka belge seç</button><button class="primary" type="submit" id="save-receipt" disabled>Harcamaları kaydet</button></div>
+    </form><p id="upload-status" role="status"></p>
+  </dialog>
+  <dialog id="document-dialog"><div class="dialog-heading"><h2>Belge ayrıntısı</h2><button class="icon-button" data-close="document-dialog" aria-label="Kapat">×</button></div><div id="document-info"></div><pre id="document-text"></pre><button class="danger" id="delete-document">Belgeyi ve kalemlerini sil</button></dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>

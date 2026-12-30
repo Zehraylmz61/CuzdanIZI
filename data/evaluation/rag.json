@@ -1,0 +1,7 @@
+[
+  {"question": "Aylık bütçe nasıl hazırlanır?", "relevant": ["kb:budget:0:0"]},
+  {"question": "Meyve suyu gıda mı, deterjan hangi kategoride?", "relevant": ["kb:budget:1:0"]},
+  {"question": "Anomali tespiti için geçmiş kayıt sayısı yeterli mi?", "relevant": ["kb:budget:2:0"]},
+  {"question": "Fatura karşılaştırmasında tüketim ve birim fiyat", "relevant": ["kb:budget:3:0"]},
+  {"question": "Kullanılmayan abonelikleri izleyerek tasarruf", "relevant": ["kb:budget:4:0"]}
+]

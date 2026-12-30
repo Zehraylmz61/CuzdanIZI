@@ -1,0 +1,21 @@
+[
+  {"aliases":["SENPILIC BAGET","ŞENPİLİÇ BAGET","SEN PILIC BAGET"],"canonical":"piliç baget","category":"Gıda","merchant":"*","basis":"Üretici adı ve ürün birlikte eşleştirilir."},
+  {"aliases":["FIDE TON KLASIK","FİDE TON KLASİK"],"canonical":"ton balığı","category":"Gıda","merchant":"*","basis":"Marka ve ürün birlikte; tek başına TON sözcüğü eşleştirilmez."},
+  {"aliases":["NEW MEXICO OZEL","NEW MEXICO ÖZEL"],"canonical":"New Mexico özel menü","category":"Restoran","merchant":"*","basis":"Kullanıcının doğruladığı adisyondaki yemek adı."},
+  {"aliases":["PAPAYA BIFTEK"],"canonical":"Papaya biftek","category":"Restoran","merchant":"*","basis":"Kullanıcının doğruladığı adisyondaki yemek adı."},
+  {"aliases":["HEDİYE PAKETİ","HEDIYE PAKETI"],"canonical":"hediye paketi","category":null,"merchant":"*","basis":"Tanınan paketleme ürünü; mevcut harcama sınıflarına eşlenmediğinde Diğer kullanılır."},
+  {"aliases":["PANDORA MODELLERİ","PANDORA MODELLERI","PANDORA BİLEKLİK"],"canonical":"Pandora takı","category":"Aksesuar","merchant":"*","basis":"Paylaşılan takı fişindeki ürün ailesi."},
+  {"aliases":["NOMINATION"],"canonical":"Nomination takı","category":"Aksesuar","merchant":"*","basis":"Paylaşılan takı fişindeki marka/ürün adı."},
+  {"aliases":["ÇAY BARDAK POŞET","CAY BARDAK POSET","POŞET ÇAY","ÇAY POŞETİ"],"canonical":"poşet çay","category":"Gıda","merchant":"*","basis":"Çay ürünü, taşıma poşetiyle karıştırılmaz."},
+  {"aliases":["MENTOS CLEAN DISP","MENTOS"],"canonical":"Mentos şekerleme/sakız","category":"Gıda","merchant":"*","basis":"Kullanıcının paylaştığı market fişindeki gıda ürünü."},
+  {"aliases":["MEDIUM CHEETOS BI","MEDIUM CHEETOS FI","CHEETOS","DORITOS"],"canonical":"mısır cipsi","category":"Gıda","merchant":"*","basis":"Tanınan cips markaları; SBI/FT gibi tek başına belirsiz parçalar eşlenmez."},
+  {"aliases":["STICKER ETİKET GLOBOX","STICKER ETIKET GLOBOX","STİCKER ETİKET GLOBOX","SIVI YAPIST","SIVI YAPİST"],"canonical":"kırtasiye ürünü","category":"Kırtasiye","merchant":"*","basis":"Sticker/etiket ve fişte kısaltılmış sıvı yapıştırıcı."},
+  {"aliases":["KAĞIT MENDİL","KAĞIT MENDİ","KAGITMENDIL","KAGITMENDI","CEP MENDİLİ"],"canonical":"kağıt mendil","category":"Ev ve temizlik","merchant":"*","allow_quantity_suffix":true,"basis":"Kağıt mendil ve son harfi kaybolmuş fiş kısaltması; adın sonuna bitişen paket sayısı kabul edilir."},
+  {"aliases":["BONCUKMAKARNA","BONCUK MAKARNA","BURGUMAKARNA","BURGU MAKARNA","FİYONKMAKARNA","FİYONK MAKARNA","MAKARNA"],"canonical":"makarna","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"Bitişik ürün adı ve gramaj; örneğin BONCUKMAKARNA500GFLZ. Rastgele makarna alt dizgileri eşlenmez."},
+  {"aliases":["KAGITPOSET","KAĞITPOŞET","LKAGITPOSET","L KAGITPOSET"],"canonical":"kağıt poşet","category":"Diğer","merchant":"*","allow_quantity_suffix":true,"basis":"Mağaza fişinde bitişik yazılmış kağıt poşet ve L boy işareti."},
+  {"aliases":["SUPANGLE","SUPANGILE","SUPANGİLE"],"canonical":"supangle","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"Tatlı adı ve bitişik gramajı; marka tek başına eşleştirilmez."},
+  {"aliases":["BİSKÜVİ","BİSKÜV","BISKUVI","BISKUV"],"canonical":"bisküvi","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"Fişte kısalmış BİSKÜV114G dahil; kökten sonra sözcük sınırı veya sayısal gramaj gerekir."},
+  {"aliases":["ÇİKOLATABTNBADEM","CIKOLATABTNBADEM","ÇİKOLATA BTN BADEM","CIKOLATA BTN BADEM"],"canonical":"bademli çikolata","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"Kullanıcının doğruladığı bitişik çikolata ürün adı; genel alt dizgi eşleştirmesi değildir."},
+  {"aliases":["KEKSÜTDİLİMİ","KEKSUTDILIMI","KEK SÜT DİLİMİ","SÜT DİLİMİ"],"canonical":"süt dilimi kek","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"KEKSÜTDİLİMİ28GKİNDR fiş kısaltması ve sayısal paket eki."},
+  {"aliases":["GOFRET"],"canonical":"gofret","category":"Gıda","merchant":"*","allow_quantity_suffix":true,"basis":"Gofret ve adına bitişik gramaj; rastgele harf devamı kabul edilmez."}
+]

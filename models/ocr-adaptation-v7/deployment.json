@@ -1,0 +1,120 @@
+{
+  "accepted": true,
+  "criterion": "Yalnız validation CER iyileşmesi ve accuracy kaybının <=0.01 olması; test seçimde kullanılmaz.",
+  "best_epoch": 8,
+  "baseline_validation": {
+    "samples": 900,
+    "accuracy": 0.6666666666666666,
+    "cer": 0.07903749890225696,
+    "wer": 0.2917109458023379
+  },
+  "adapted_validation": {
+    "samples": 900,
+    "accuracy": 0.7,
+    "cer": 0.06358127689470448,
+    "wer": 0.24920297555791712
+  },
+  "model_sha256": "4c0b6c0a97114d7d499f8b30a3fb11855839b76831e9e9c1091230d0553ab80d",
+  "initial_checkpoint": "models/ocr-adaptation/best.pdparams",
+  "initial_sha256": "b338283c08f102844d76c5216d07c78fee12f7086f390d020b8a08f82b2bcc9f",
+  "baseline_validation_guards": {
+    "legacy": {
+      "samples": 164,
+      "accuracy": 0.7439024390243902,
+      "cer": 0.034031413612565446,
+      "wer": 0.16265060240963855
+    },
+    "scu": {
+      "samples": 750,
+      "accuracy": 0.7453333333333333,
+      "cer": 0.04644904644904645,
+      "wer": 0.19527896995708155
+    }
+  },
+  "adapted_validation_guards": {
+    "legacy": {
+      "samples": 164,
+      "accuracy": 0.7560975609756098,
+      "cer": 0.02931937172774869,
+      "wer": 0.16265060240963855
+    },
+    "scu": {
+      "samples": 750,
+      "accuracy": 0.7706666666666667,
+      "cer": 0.037206037206037205,
+      "wer": 0.16952789699570817
+    }
+  },
+  "export_verified": true,
+  "acceptance_gates": {
+    "overall_cer_improves": true,
+    "accuracy_preserved": true,
+    "turkish_cer_preserved": true,
+    "legacy_cer_preserved": true,
+    "coru_cer_preserved": true
+  },
+  "inference_sha256": "c14a4ac1c63af902fe477fb4afdaa837895d48efef2bfe685e716436366a3eb0",
+  "export_validation": {
+    "current": {
+      "all": {
+        "samples": 900,
+        "accuracy": 0.6666666666666666,
+        "cer": 0.07903749890225696,
+        "wer": 0.2917109458023379
+      },
+      "SCU-CENG/Receipt-Dataset": {
+        "samples": 750,
+        "accuracy": 0.7386666666666667,
+        "cer": 0.04644904644904645,
+        "wer": 0.20386266094420602
+      },
+      "Timokerr/CORU": {
+        "samples": 150,
+        "accuracy": 0.30666666666666664,
+        "cer": 0.17711267605633804,
+        "wer": 0.5454545454545454
+      },
+      "legacy": {
+        "samples": 164,
+        "accuracy": 0.7134146341463414,
+        "cer": 0.03926701570680628,
+        "wer": 0.18373493975903615
+      }
+    },
+    "candidate": {
+      "all": {
+        "samples": 900,
+        "accuracy": 0.7,
+        "cer": 0.06358127689470448,
+        "wer": 0.24920297555791712
+      },
+      "SCU-CENG/Receipt-Dataset": {
+        "samples": 750,
+        "accuracy": 0.7693333333333333,
+        "cer": 0.03697203697203697,
+        "wer": 0.17167381974248927
+      },
+      "Timokerr/CORU": {
+        "samples": 150,
+        "accuracy": 0.35333333333333333,
+        "cer": 0.14366197183098592,
+        "wer": 0.4731404958677686
+      },
+      "legacy": {
+        "samples": 164,
+        "accuracy": 0.7317073170731707,
+        "cer": 0.032984293193717276,
+        "wer": 0.1716867469879518
+      }
+    }
+  },
+  "export_validation_accepted": true,
+  "real_receipt_gates": {
+    "totals_preserved": true,
+    "dates_preserved": true,
+    "line_amounts_preserved": true,
+    "no_correct_total_lost": true,
+    "no_correct_date_lost": true
+  },
+  "production_selected": true
+}

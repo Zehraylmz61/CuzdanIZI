@@ -1,0 +1,23 @@
+[
+  {"description":"T.BUĞDYUNLUEKMEK350G","category":"Gıda","kind":"user_reported_spelling"},
+  {"description":"tam buğday ekmek","category":"Gıda","kind":"context_regression"},
+  {"description":"EKSI MAYALI TAMBUGDAYEKMEGI450G","category":"Gıda","kind":"context_regression"},
+  {"description":"KEPEKLISANDVICEKMEGI 6LI","category":"Gıda","kind":"context_regression"},
+  {"description":"Uzun saplı paslanmaz ekmek bıçağı","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"EKMEKKIZARTMAMAKINESI 2DILIM","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"Şeffaf kapaklı ekmek saklama kutusu","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"Tavuk desenli kağıt peçete 100 lü","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"Limon aromalı doğal maden suyu 6lı","category":"Gıda","kind":"context_regression"},
+  {"description":"Limon kokulu sıvı bulaşık deterjanı 750ml","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"YAPIŞMAZCIKOLATAKALIBI SILIKON","category":"Ev ve temizlik","kind":"context_regression"},
+  {"description":"MEYVELI PASTA DILIMI 250G","category":"Gıda","kind":"context_regression"},
+  {"description":"SUTDILIMIKEK 28G","category":"Gıda","kind":"context_regression"},
+  {"description":"Meyve desenli çizgili okul defteri","category":"Kırtasiye","kind":"context_regression"},
+  {"description":"Çilek desenli pamuklu çocuk gömleği","category":"Giyim","kind":"context_regression"},
+  {"description":"SUPANGLE 200G","category":"Gıda","kind":"prior_user_regression"},
+  {"description":"BİSKÜV114G ETİBURÇAK *1. *3","category":"Gıda","kind":"prior_user_regression"},
+  {"description":"ÇİKOLATABTNBADEM 80G","category":"Gıda","kind":"prior_user_regression"},
+  {"description":"QZXUNKNOWN 984375","category":null,"kind":"unknown"},
+  {"description":"SBI","category":null,"kind":"unknown"},
+  {"description":"FT","category":null,"kind":"unknown"}
+]

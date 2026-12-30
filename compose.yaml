@@ -1,0 +1,118 @@
+services:
+  ocr:
+    image: fintrack-ocr:local
+    build:
+      context: .
+      dockerfile: Dockerfile.ocr
+    volumes:
+      - paddle-ocr-cache:/home/fintrack/.paddlex
+      - ./models:/app/models:ro
+    environment:
+      DISABLE_MODEL_SOURCE_CHECK: 'True'
+      FINTRACK_OCR_MODEL_ROOT: ${FINTRACK_OCR_MODEL_ROOT:-/app/models/ocr-adaptation-v7}
+    restart: unless-stopped
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://localhost:8001/health', timeout=5)"]
+      interval: 10s
+      timeout: 5s
+      start_period: 600s
+      retries: 3
+  app:
+    image: fintrack-ai:local
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      FINTRACK_STATE: /app/runtime
+      TZ: Europe/Istanbul
+      OCR_BACKEND: ${OCR_BACKEND:-paddleocr}
+      PADDLEOCR_URL: http://ocr:8001
+    depends_on:
+      ocr:
+        condition: service_healthy
+    volumes:
+      - fintrack-state:/app/runtime
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./data:/app/data
+    restart: unless-stopped
+  train:
+    image: fintrack-ai:local
+    build: .
+    profiles: [tools]
+    command: [python, -m, scripts.train]
+    environment:
+      PADDLEOCR_URL: http://ocr:8001
+      OPENBLAS_NUM_THREADS: '4'
+      OMP_NUM_THREADS: '4'
+      MKL_NUM_THREADS: '4'
+    volumes:
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./data:/app/data
+  test:
+    image: fintrack-ai:local
+    build: .
+    profiles: [tools]
+    command: [python, -m, pytest, -q, -p, no:cacheprovider]
+    tmpfs:
+      - /app/runtime
+  finetune:
+    image: fintrack-ml:local
+    build:
+      context: .
+      dockerfile: Dockerfile.ml
+    profiles: [ml]
+    volumes:
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./data:/app/data
+      - hf-cache:/home/fintrack/.cache/huggingface
+  ocr-finetune:
+    image: fintrack-ocr:local
+    build:
+      context: .
+      dockerfile: Dockerfile.ocr
+    profiles: [tools]
+    environment:
+      DISABLE_MODEL_SOURCE_CHECK: 'True'
+    command: [python, -m, scripts.finetune_ocr]
+    volumes:
+      - ./models:/app/models
+      - ./reports:/app/reports
+      - ./data:/app/data
+      - ./scripts:/app/scripts:ro
+      - paddle-ocr-cache:/home/fintrack/.paddlex:ro
+  auth-qa:
+    image: fintrack-ai:local
+    profiles: [qa]
+    environment:
+      FINTRACK_STATE: /app/runtime
+      GEMINI_ENABLED: 'false'
+      OPENAI_ENABLED: 'false'
+      OCR_BACKEND: tesseract
+    volumes:
+      - auth-qa-state:/app/runtime
+      - ./models:/app/models:ro
+      - ./reports:/app/reports:ro
+  browser-test:
+    profiles: [qa]
+    build:
+      context: .
+      dockerfile: Dockerfile.browser
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      BASE_URL: http://app:8000
+    volumes:
+      - ./reports/screenshots:/artifacts
+      - ./data/raw/turkish-receipts:/fixtures:ro
+volumes:
+  auth-qa-state:
+  fintrack-state:
+  hf-cache:
+  paddle-ocr-cache:

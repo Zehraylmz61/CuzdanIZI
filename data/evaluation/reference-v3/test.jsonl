@@ -1,0 +1,1035 @@
+{"description": "vişne suyu", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu satın alımı", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu alışverişi", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu ödemesi", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VISNE SUYU 1 ADET", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu 1 paket", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VISNE SUYU BEDELI", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu fiş kalemi", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği satın alımı", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği alışverişi", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği ödemesi", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KARISIK MEYVE ICECEGI 1 ADET", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği 1 paket", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KARISIK MEYVE ICECEGI BEDELI", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "karışık meyve içeceği fiş kalemi", "category": "Gıda", "group": "karisik meyve icecegi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt satın alımı", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt alışverişi", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt ödemesi", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SUT 1 ADET", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt 1 paket", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SUT BEDELI", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "süt fiş kalemi", "category": "Gıda", "group": "sut", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir satın alımı", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir alışverişi", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir ödemesi", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "BEYAZ PEYNIR 1 ADET", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir 1 paket", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "BEYAZ PEYNIR BEDELI", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir fiş kalemi", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates satın alımı", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates alışverişi", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates ödemesi", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "PATATES 1 ADET", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates 1 paket", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "PATATES BEDELI", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "patates fiş kalemi", "category": "Gıda", "group": "patates", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan satın alımı", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan alışverişi", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan ödemesi", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SOGAN 1 ADET", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan 1 paket", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SOGAN BEDELI", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "soğan fiş kalemi", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un satın alımı", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un alışverişi", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un ödemesi", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UN 1 ADET", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un 1 paket", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UN BEDELI", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "un fiş kalemi", "category": "Gıda", "group": "un", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi satın alımı", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi alışverişi", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi ödemesi", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TURK KAHVESI PAKETI 1 ADET", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi 1 paket", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TURK KAHVESI PAKETI BEDELI", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Türk kahvesi paketi fiş kalemi", "category": "Gıda", "group": "turk kahvesi paketi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu satın alımı", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu alışverişi", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu ödemesi", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MADEN SUYU 1 ADET", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu 1 paket", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MADEN SUYU BEDELI", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "maden suyu fiş kalemi", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping satın alımı", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping alışverişi", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping ödemesi", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "GROCERY SHOPPING 1 ADET", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping 1 paket", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "GROCERY SHOPPING BEDELI", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "grocery shopping fiş kalemi", "category": "Gıda", "group": "grocery shopping", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi satın alımı", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi alışverişi", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi ödemesi", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "OTOYOL GECISI 1 ADET", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi 1 paket", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "OTOYOL GECISI BEDELI", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "otoyol geçişi fiş kalemi", "category": "Ulaşım", "group": "otoyol gecisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti satın alımı", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti alışverişi", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti ödemesi", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UCAK BILETI 1 ADET", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti 1 paket", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UCAK BILETI BEDELI", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti fiş kalemi", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti satın alımı", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti alışverişi", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti ödemesi", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOLMUS UCRETI 1 ADET", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti 1 paket", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOLMUS UCRETI BEDELI", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dolmuş ücreti fiş kalemi", "category": "Ulaşım", "group": "dolmus ucreti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü satın alımı", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü alışverişi", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü ödemesi", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DONER MENU 1 ADET", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü 1 paket", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DONER MENU BEDELI", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "döner menü fiş kalemi", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü satın alımı", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü alışverişi", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü ödemesi", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HAMBURGER MENU 1 ADET", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü 1 paket", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HAMBURGER MENU BEDELI", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü fiş kalemi", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş satın alımı", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş alışverişi", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş ödemesi", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "YEMEKSEPETI SIPARIS 1 ADET", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş 1 paket", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "YEMEKSEPETI SIPARIS BEDELI", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yemeksepeti sipariş fiş kalemi", "category": "Restoran", "group": "yemeksepeti siparis", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek satın alımı", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek alışverişi", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek ödemesi", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "GETIR YEMEK 1 ADET", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek 1 paket", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "GETIR YEMEK BEDELI", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "getir yemek fiş kalemi", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı satın alımı", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı alışverişi", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı ödemesi", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "PASTANEDE TATLI 1 ADET", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı 1 paket", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "PASTANEDE TATLI BEDELI", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "pastanede tatlı fiş kalemi", "category": "Restoran", "group": "pastanede tatli", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay satın alımı", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay alışverişi", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay ödemesi", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KAFEDE CAY 1 ADET", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay 1 paket", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KAFEDE CAY BEDELI", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kafede çay fiş kalemi", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek satın alımı", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek alışverişi", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek ödemesi", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DISARIDA YEMEK 1 ADET", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek 1 paket", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DISARIDA YEMEK BEDELI", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dışarıda yemek fiş kalemi", "category": "Restoran", "group": "disarida yemek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery satın alımı", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery alışverişi", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery ödemesi", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "FOOD DELIVERY 1 ADET", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery 1 paket", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "FOOD DELIVERY BEDELI", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "food delivery fiş kalemi", "category": "Restoran", "group": "food delivery", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası satın alımı", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası alışverişi", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası ödemesi", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOGALGAZ FATURASI 1 ADET", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası 1 paket", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOGALGAZ FATURASI BEDELI", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doğalgaz faturası fiş kalemi", "category": "Fatura", "group": "dogalgaz faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası satın alımı", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası alışverişi", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası ödemesi", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INTERNET FATURASI 1 ADET", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası 1 paket", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INTERNET FATURASI BEDELI", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet faturası fiş kalemi", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası satın alımı", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası alışverişi", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası ödemesi", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TELEFON FATURASI 1 ADET", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası 1 paket", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TELEFON FATURASI BEDELI", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası fiş kalemi", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura satın alımı", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura alışverişi", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura ödemesi", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VODAFONE FATURA 1 ADET", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura 1 paket", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VODAFONE FATURA BEDELI", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Vodafone fatura fiş kalemi", "category": "Fatura", "group": "vodafone fatura", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill satın alımı", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill alışverişi", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill ödemesi", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ELECTRICITY BILL 1 ADET", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill 1 paket", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ELECTRICITY BILL BEDELI", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "electricity bill fiş kalemi", "category": "Fatura", "group": "electricity bill", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription satın alımı", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription alışverişi", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription ödemesi", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INTERNET SUBSCRIPTION 1 ADET", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription 1 paket", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INTERNET SUBSCRIPTION BEDELI", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "internet subscription fiş kalemi", "category": "Fatura", "group": "internet subscription", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi satın alımı", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi alışverişi", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi ödemesi", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VITAMIN TAKVIYESI 1 ADET", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi 1 paket", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "VITAMIN TAKVIYESI BEDELI", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi fiş kalemi", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik satın alımı", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik alışverişi", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik ödemesi", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LABORATUVAR TETKIK 1 ADET", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik 1 paket", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LABORATUVAR TETKIK BEDELI", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laboratuvar tetkik fiş kalemi", "category": "Sağlık", "group": "laboratuvar tetkik", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı satın alımı", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı alışverişi", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı ödemesi", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "FIZYOTERAPI SEANSI 1 ADET", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı 1 paket", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "FIZYOTERAPI SEANSI BEDELI", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "fizyoterapi seansı fiş kalemi", "category": "Sağlık", "group": "fizyoterapi seansi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti satın alımı", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti alışverişi", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti ödemesi", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TANSIYON ALETI 1 ADET", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti 1 paket", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TANSIYON ALETI BEDELI", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti fiş kalemi", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens satın alımı", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens alışverişi", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens ödemesi", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KONTAKT LENS 1 ADET", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens 1 paket", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KONTAKT LENS BEDELI", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens fiş kalemi", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment satın alımı", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment alışverişi", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment ödemesi", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOCTOR APPOINTMENT 1 ADET", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment 1 paket", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DOCTOR APPOINTMENT BEDELI", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "doctor appointment fiş kalemi", "category": "Sağlık", "group": "doctor appointment", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination satın alımı", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination alışverişi", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination ödemesi", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MEDICAL EXAMINATION 1 ADET", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination 1 paket", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MEDICAL EXAMINATION BEDELI", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "medical examination fiş kalemi", "category": "Sağlık", "group": "medical examination", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu satın alımı", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu alışverişi", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu ödemesi", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INGILIZCE KURSU 1 ADET", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu 1 paket", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "INGILIZCE KURSU BEDELI", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "İngilizce kursu fiş kalemi", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders satın alımı", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders alışverişi", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders ödemesi", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UDEMY DERS 1 ADET", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders 1 paket", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "UDEMY DERS BEDELI", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Udemy ders fiş kalemi", "category": "Eğitim", "group": "udemy ders", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası satın alımı", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası alışverişi", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası ödemesi", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS SORU BANKASI 1 ADET", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası 1 paket", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS SORU BANKASI BEDELI", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "KPSS soru bankası fiş kalemi", "category": "Eğitim", "group": "kpss soru bankasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi satın alımı", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi alışverişi", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi ödemesi", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "BOYA KALEMI 1 ADET", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi 1 paket", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "BOYA KALEMI BEDELI", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi fiş kalemi", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi satın alımı", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi alışverişi", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi ödemesi", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HESAP MAKINESI 1 ADET", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi 1 paket", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HESAP MAKINESI BEDELI", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi fiş kalemi", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka satın alımı", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka alışverişi", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka ödemesi", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HIRKA 1 ADET", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka 1 paket", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "HIRKA BEDELI", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "hırka fiş kalemi", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek satın alımı", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek alışverişi", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek ödemesi", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ETEK 1 ADET", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek 1 paket", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ETEK BEDELI", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "etek fiş kalemi", "category": "Giyim", "group": "etek", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise satın alımı", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise alışverişi", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise ödemesi", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TAKIM ELBISE 1 ADET", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise 1 paket", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TAKIM ELBISE BEDELI", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "takım elbise fiş kalemi", "category": "Giyim", "group": "takim elbise", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket satın alımı", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket alışverişi", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket ödemesi", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "CEKET 1 ADET", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket 1 paket", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "CEKET BEDELI", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "ceket fiş kalemi", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal satın alımı", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal alışverişi", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal ödemesi", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SAL 1 ADET", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal 1 paket", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SAL BEDELI", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şal fiş kalemi", "category": "Giyim", "group": "sal", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman satın alımı", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman alışverişi", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman ödemesi", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SPOR ESOFMAN 1 ADET", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman 1 paket", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SPOR ESOFMAN BEDELI", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "spor eşofman fiş kalemi", "category": "Giyim", "group": "spor esofman", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti satın alımı", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti alışverişi", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti ödemesi", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TIYATRO BILETI 1 ADET", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti 1 paket", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "TIYATRO BILETI BEDELI", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tiyatro bileti fiş kalemi", "category": "Eğlence", "group": "tiyatro bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi satın alımı", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi alışverişi", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi ödemesi", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MUZE GIRISI 1 ADET", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi 1 paket", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MUZE GIRISI BEDELI", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "müze girişi fiş kalemi", "category": "Eğlence", "group": "muze girisi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun satın alımı", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun alışverişi", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun ödemesi", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "STEAM OYUN 1 ADET", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun 1 paket", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "STEAM OYUN BEDELI", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Steam oyun fiş kalemi", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass satın alımı", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass alışverişi", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass ödemesi", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "XBOX GAME PASS 1 ADET", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass 1 paket", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "XBOX GAME PASS BEDELI", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "Xbox game pass fiş kalemi", "category": "Eğlence", "group": "xbox game pass", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu satın alımı", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu alışverişi", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu ödemesi", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MASA OYUNU 1 ADET", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu 1 paket", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "MASA OYUNU BEDELI", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu fiş kalemi", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti satın alımı", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti alışverişi", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti ödemesi", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LUNAPARK BILETI 1 ADET", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti 1 paket", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LUNAPARK BILETI BEDELI", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lunapark bileti fiş kalemi", "category": "Eğlence", "group": "lunapark bileti", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş satın alımı", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş alışverişi", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş ödemesi", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "EGLENCE PARKI GIRIS 1 ADET", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş 1 paket", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "EGLENCE PARKI GIRIS BEDELI", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "eğlence parkı giriş fiş kalemi", "category": "Eğlence", "group": "eglence parki giris", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan satın alımı", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan alışverişi", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan ödemesi", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SAMPUAN 1 ADET", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan 1 paket", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "SAMPUAN BEDELI", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "şampuan fiş kalemi", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası satın alımı", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası alışverişi", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası ödemesi", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DIS FIRCASI 1 ADET", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası 1 paket", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DIS FIRCASI BEDELI", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası fiş kalemi", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü satın alımı", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü alışverişi", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü ödemesi", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "YAG COZUCU 1 ADET", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü 1 paket", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "YAG COZUCU BEDELI", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü fiş kalemi", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı satın alımı", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı alışverişi", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı ödemesi", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LAVABO ACICI 1 ADET", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı 1 paket", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LAVABO ACICI BEDELI", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı fiş kalemi", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent satın alımı", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent alışverişi", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent ödemesi", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LAUNDRY DETERGENT 1 ADET", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent 1 paket", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "LAUNDRY DETERGENT BEDELI", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "laundry detergent fiş kalemi", "category": "Ev ve temizlik", "group": "laundry detergent", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap satın alımı", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap alışverişi", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap ödemesi", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DISH SOAP 1 ADET", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap 1 paket", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "DISH SOAP BEDELI", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "dish soap fiş kalemi", "category": "Ev ve temizlik", "group": "dish soap", "source": "fintrack-tr-synthetic-v1", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat 500 GR", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat 1 KG", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat 1 LT", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat 6 LI", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat %1", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tavuk kanat alışverişi", "category": "Gıda", "group": "product:tavuk kanat", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana 500 GR", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana 1 KG", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana 1 LT", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana 6 LI", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana %1", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dana alışverişi", "category": "Gıda", "group": "product:dana", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma 500 GR", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma 1 KG", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma 1 LT", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma 6 LI", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma %1", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pastırma alışverişi", "category": "Gıda", "group": "product:pastirma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek 500 GR", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek 1 KG", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek 1 LT", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek 6 LI", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek %1", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "levrek alışverişi", "category": "Gıda", "group": "product:levrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "süt 500 GR", "category": "Gıda", "group": "sut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "süt 1 KG", "category": "Gıda", "group": "sut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "süt 1 LT", "category": "Gıda", "group": "sut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "süt 6 LI", "category": "Gıda", "group": "sut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "süt %1", "category": "Gıda", "group": "sut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir 500 GR", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir 1 KG", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir 1 LT", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir 6 LI", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir %1", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "peynir alışverişi", "category": "Gıda", "group": "product:peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti 500 GR", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti 1 KG", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti 1 LT", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti 6 LI", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti %1", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "spagetti alışverişi", "category": "Gıda", "group": "product:spagetti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye 500 GR", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye 1 KG", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye 1 LT", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye 6 LI", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye %1", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şehriye alışverişi", "category": "Gıda", "group": "product:sehriye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya 500 GR", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya 1 KG", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya 1 LT", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya 6 LI", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya %1", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "barbunya alışverişi", "category": "Gıda", "group": "product:barbunya", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "un 500 GR", "category": "Gıda", "group": "un", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "un 1 KG", "category": "Gıda", "group": "un", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "un 1 LT", "category": "Gıda", "group": "un", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "un 6 LI", "category": "Gıda", "group": "un", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "un %1", "category": "Gıda", "group": "un", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek 500 GR", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek 1 KG", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek 1 LT", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek 6 LI", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek %1", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gevrek alışverişi", "category": "Gıda", "group": "product:gevrek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "patates 500 GR", "category": "Gıda", "group": "patates", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "patates 1 KG", "category": "Gıda", "group": "patates", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "patates 1 LT", "category": "Gıda", "group": "patates", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "patates 6 LI", "category": "Gıda", "group": "patates", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "patates %1", "category": "Gıda", "group": "patates", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "soğan 500 GR", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "soğan 1 KG", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "soğan 1 LT", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "soğan 6 LI", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "soğan %1", "category": "Gıda", "group": "sogan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp 500 GR", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp 1 KG", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp 1 LT", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp 6 LI", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp %1", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "turp alışverişi", "category": "Gıda", "group": "product:turp", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut 500 GR", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut 1 KG", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut 1 LT", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut 6 LI", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut %1", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "armut alışverişi", "category": "Gıda", "group": "product:armut", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne 500 GR", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne 1 KG", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne 1 LT", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne 6 LI", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne %1", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne alışverişi", "category": "Gıda", "group": "product:visne", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm 500 GR", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm 1 KG", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm 1 LT", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm 6 LI", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm %1", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "üzüm alışverişi", "category": "Gıda", "group": "product:uzum", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma 500 GR", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma 1 KG", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma 1 LT", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma 6 LI", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma %1", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hurma alışverişi", "category": "Gıda", "group": "product:hurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça 500 GR", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça 1 KG", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça 1 LT", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça 6 LI", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça %1", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "salça alışverişi", "category": "Gıda", "group": "product:salca", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz 500 GR", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz 1 KG", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz 1 LT", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz 6 LI", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz %1", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceviz alışverişi", "category": "Gıda", "group": "product:ceviz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi 500 GR", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi 1 KG", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi 1 LT", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi 6 LI", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi %1", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "leblebi alışverişi", "category": "Gıda", "group": "product:leblebi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu 500 GR", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu 1 KG", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu 1 LT", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu 6 LI", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vişne suyu %1", "category": "Gıda", "group": "visne suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar 500 GR", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar 1 KG", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar 1 LT", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar 6 LI", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar %1", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "nektar alışverişi", "category": "Gıda", "group": "product:nektar", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "maden suyu 500 GR", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "maden suyu 1 KG", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "maden suyu 1 LT", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "maden suyu 6 LI", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "maden suyu %1", "category": "Gıda", "group": "maden suyu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz 500 GR", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz 1 KG", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz 1 LT", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz 6 LI", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz %1", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "gazoz alışverişi", "category": "Gıda", "group": "product:gazoz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu 500 GR", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu 1 KG", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu 1 LT", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu 6 LI", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu %1", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "meysu alışverişi", "category": "Gıda", "group": "product:meysu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay 500 GR", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay 1 KG", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay 1 LT", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay 6 LI", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay %1", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çay alışverişi", "category": "Gıda", "group": "product:cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma 500 GR", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma 1 KG", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma 1 LT", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma 6 LI", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma %1", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurma alışverişi", "category": "Gıda", "group": "product:dondurma", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding 500 GR", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding 1 KG", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding 1 LT", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding 6 LI", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding %1", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "puding alışverişi", "category": "Gıda", "group": "product:puding", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve 500 GR", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve 1 KG", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve 1 LT", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve 6 LI", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve %1", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "konserve alışverişi", "category": "Gıda", "group": "product:konserve", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir 500 GR", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir 1 KG", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir 1 LT", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir 6 LI", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "beyaz peynir %1", "category": "Gıda", "group": "beyaz peynir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye 500 GR", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye 1 KG", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye 1 LT", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye 6 LI", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye %1", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dondurulmuş bezelye alışverişi", "category": "Gıda", "group": "product:dondurulmus bezelye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık 500 GR", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık 1 KG", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık 1 LT", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık 6 LI", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık %1", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "bulaşık alışverişi", "category": "Ev ve temizlik", "group": "product:bulasik", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır 500 GR", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır 1 KG", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır 1 LT", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır 6 LI", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır %1", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır alışverişi", "category": "Ev ve temizlik", "group": "product:camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı 500 GR", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı 1 KG", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı 1 LT", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı 6 LI", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı %1", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "çamaşır yumuşatıcı alışverişi", "category": "Ev ve temizlik", "group": "product:camasir yumusatici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır 500 GR", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır 1 KG", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır 1 LT", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır 6 LI", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır %1", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ace çamaşır alışverişi", "category": "Ev ve temizlik", "group": "product:ace camasir", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem 500 GR", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem 1 KG", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem 1 LT", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem 6 LI", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem %1", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "cif krem alışverişi", "category": "Ev ve temizlik", "group": "product:cif krem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril 500 GR", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril 1 KG", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril 1 LT", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril 6 LI", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril %1", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pril alışverişi", "category": "Ev ve temizlik", "group": "product:pril", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso 500 GR", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso 1 KG", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso 1 LT", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso 6 LI", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso %1", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "rinso alışverişi", "category": "Ev ve temizlik", "group": "product:rinso", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo 500 GR", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo 1 KG", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo 1 LT", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo 6 LI", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo %1", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "omo alışverişi", "category": "Ev ve temizlik", "group": "product:omo", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şampuan 500 GR", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şampuan 1 KG", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şampuan 1 LT", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şampuan 6 LI", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şampuan %1", "category": "Ev ve temizlik", "group": "sampuan", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası 500 GR", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası 1 KG", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası 1 LT", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası 6 LI", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "diş fırçası %1", "category": "Ev ve temizlik", "group": "dis fircasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü 500 GR", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü 1 KG", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü 1 LT", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü 6 LI", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yağ çözücü %1", "category": "Ev ve temizlik", "group": "yag cozucu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı 500 GR", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı 1 KG", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı 1 LT", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı 6 LI", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "lavabo açıcı %1", "category": "Ev ve temizlik", "group": "lavabo acici", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kafede çay 500 GR", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kafede çay 1 KG", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kafede çay 1 LT", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kafede çay 6 LI", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kafede çay %1", "category": "Restoran", "group": "kafede cay", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "döner menü 500 GR", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "döner menü 1 KG", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "döner menü 1 LT", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "döner menü 6 LI", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "döner menü %1", "category": "Restoran", "group": "doner menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü 500 GR", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü 1 KG", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü 1 LT", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü 6 LI", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hamburger menü %1", "category": "Restoran", "group": "hamburger menu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "getir yemek 500 GR", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "getir yemek 1 KG", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "getir yemek 1 LT", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "getir yemek 6 LI", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "getir yemek %1", "category": "Restoran", "group": "getir yemek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart 500 GR", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart 1 KG", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart 1 LT", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart 6 LI", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart %1", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ankarakart alışverişi", "category": "Ulaşım", "group": "product:ankarakart", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur 500 GR", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur 1 KG", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur 1 LT", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur 6 LI", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur %1", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vapur alışverişi", "category": "Ulaşım", "group": "product:vapur", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt 500 GR", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt 1 KG", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt 1 LT", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt 6 LI", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt %1", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "yakıt alışverişi", "category": "Ulaşım", "group": "product:yakit", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti 500 GR", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti 1 KG", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti 1 LT", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti 6 LI", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "uçak bileti %1", "category": "Ulaşım", "group": "ucak bileti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş 500 GR", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş 1 KG", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş 1 LT", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş 6 LI", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş %1", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "dolmuş alışverişi", "category": "Ulaşım", "group": "product:dolmus", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter 500 GR", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter 1 KG", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter 1 LT", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter 6 LI", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter %1", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "scooter alışverişi", "category": "Ulaşım", "group": "product:scooter", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "internet faturası 500 GR", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "internet faturası 1 KG", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "internet faturası 1 LT", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "internet faturası 6 LI", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "internet faturası %1", "category": "Fatura", "group": "internet faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası 500 GR", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası 1 KG", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası 1 LT", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası 6 LI", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "telefon faturası %1", "category": "Fatura", "group": "telefon faturasi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa 500 GR", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa 1 KG", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa 1 LT", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa 6 LI", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa %1", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "enerjisa alışverişi", "category": "Fatura", "group": "product:enerjisa", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz 500 GR", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz 1 KG", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz 1 LT", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz 6 LI", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz %1", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "başkentgaz alışverişi", "category": "Fatura", "group": "product:baskentgaz", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane 500 GR", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane 1 KG", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane 1 LT", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane 6 LI", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane %1", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eczane alışverişi", "category": "Sağlık", "group": "product:eczane", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti 500 GR", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti 1 KG", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti 1 LT", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti 6 LI", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "tansiyon aleti %1", "category": "Sağlık", "group": "tansiyon aleti", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens 500 GR", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens 1 KG", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens 1 LT", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens 6 LI", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kontakt lens %1", "category": "Sağlık", "group": "kontakt lens", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi 500 GR", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi 1 KG", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi 1 LT", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi 6 LI", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "vitamin takviyesi %1", "category": "Sağlık", "group": "vitamin takviyesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem 500 GR", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem 1 KG", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem 1 LT", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem 6 LI", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem %1", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kalem alışverişi", "category": "Eğitim", "group": "product:kalem", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye 500 GR", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye 1 KG", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye 1 LT", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye 6 LI", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye %1", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "kırtasiye alışverişi", "category": "Eğitim", "group": "product:kirtasiye", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ingilizce kursu 500 GR", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ingilizce kursu 1 KG", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ingilizce kursu 1 LT", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ingilizce kursu 6 LI", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ingilizce kursu %1", "category": "Eğitim", "group": "ingilizce kursu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy 500 GR", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy 1 KG", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy 1 LT", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy 6 LI", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy %1", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "udemy alışverişi", "category": "Eğitim", "group": "product:udemy", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi 500 GR", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi 1 KG", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi 1 LT", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi 6 LI", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "boya kalemi %1", "category": "Eğitim", "group": "boya kalemi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi 500 GR", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi 1 KG", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi 1 LT", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi 6 LI", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hesap makinesi %1", "category": "Eğitim", "group": "hesap makinesi", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama 500 GR", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama 1 KG", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama 1 LT", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama 6 LI", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama %1", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "pijama alışverişi", "category": "Giyim", "group": "product:pijama", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hırka 500 GR", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hırka 1 KG", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hırka 1 LT", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hırka 6 LI", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "hırka %1", "category": "Giyim", "group": "hirka", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "etek 500 GR", "category": "Giyim", "group": "etek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "etek 1 KG", "category": "Giyim", "group": "etek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "etek 1 LT", "category": "Giyim", "group": "etek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "etek 6 LI", "category": "Giyim", "group": "etek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "etek %1", "category": "Giyim", "group": "etek", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceket 500 GR", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceket 1 KG", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceket 1 LT", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceket 6 LI", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ceket %1", "category": "Giyim", "group": "ceket", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şal 500 GR", "category": "Giyim", "group": "sal", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şal 1 KG", "category": "Giyim", "group": "sal", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şal 1 LT", "category": "Giyim", "group": "sal", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şal 6 LI", "category": "Giyim", "group": "sal", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "şal %1", "category": "Giyim", "group": "sal", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman 500 GR", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman 1 KG", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman 1 LT", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman 6 LI", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman %1", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "eşofman alışverişi", "category": "Giyim", "group": "product:esofman", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze 500 GR", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze 1 KG", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze 1 LT", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze 6 LI", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze %1", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "müze alışverişi", "category": "Eğlence", "group": "product:muze", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "steam oyun 500 GR", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "steam oyun 1 KG", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "steam oyun 1 LT", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "steam oyun 6 LI", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "steam oyun %1", "category": "Eğlence", "group": "steam oyun", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu 500 GR", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu 1 KG", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu 1 LT", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu 6 LI", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "masa oyunu %1", "category": "Eğlence", "group": "masa oyunu", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival 500 GR", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival 1 KG", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival 1 LT", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival 6 LI", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival %1", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "festival alışverişi", "category": "Eğlence", "group": "product:festival", "source": "fintrack-tr-receipt-v2", "synthetic": "True", "split": "test"}
+{"description": "ZOMATO ONLINE ORDER", "category": "Restoran", "group": "zomato", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "STAR*HEALTH*INSURANCE MEDICAL", "category": "Sağlık", "group": "star health insurance", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NHAI*TOLL RECHARGE", "category": "Ulaşım", "group": "nhai toll", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIO*FIBER AUTO DEBIT", "category": "Fatura", "group": "jio fiber", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "GAANA*MUSIC SUBSCRIPTION", "category": "Eğlence", "group": "gaana music", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS ZOMATO RESTAURANT", "category": "Restoran", "group": "zomato", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS IRCTC*UTS FUEL", "category": "Ulaşım", "group": "irctc uts", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "STAR*HEALTH*INSURANCE PAYMENT", "category": "Sağlık", "group": "star health insurance", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "GAANA*MUSIC RENEWAL", "category": "Eğlence", "group": "gaana music", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD PHARMEASY", "category": "Sağlık", "group": "pharmeasy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "INDIAN*OIL* RIDE", "category": "Ulaşım", "group": "indian oil", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NEFT HP*GAS UTILITY", "category": "Fatura", "group": "hp gas", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BOUNCE*SCOOTER* RIDE", "category": "Ulaşım", "group": "bounce scooter", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "TATA*POWER AUTO DEBIT", "category": "Fatura", "group": "tata power", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT SHELL*FUEL TRANSPORT", "category": "Ulaşım", "group": "shell fuel", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS STAR*HEALTH*INSURANCE PHARMA", "category": "Sağlık", "group": "star health insurance", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS GAANA*MUSIC ENTERTAINMENT", "category": "Eğlence", "group": "gaana music", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS NHAI*TOLL FUEL", "category": "Ulaşım", "group": "nhai toll", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD HDFC*ERGO*HEALTH", "category": "Sağlık", "group": "hdfc ergo health", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HP*GAS AUTO DEBIT", "category": "Fatura", "group": "hp gas", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "GAANA*MUSIC*MONTHLY", "category": "Eğlence", "group": "gaana music", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PIZZA*HUT ONLINE ORDER", "category": "Restoran", "group": "pizza hut", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIOSAAVN RENEWAL", "category": "Eğlence", "group": "jiosaavn", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HDFC*ERGO*HEALTH MEDICAL", "category": "Sağlık", "group": "hdfc ergo health", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT INDIAN*OIL TRANSPORT", "category": "Ulaşım", "group": "indian oil", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BBPS JIO*FIBER", "category": "Fatura", "group": "jio fiber", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "TATA*POWER BILL PAYMENT", "category": "Fatura", "group": "tata power", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS SHELL*FUEL FUEL", "category": "Ulaşım", "group": "shell fuel", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PIZZA*HUT FOOD DELIVERY", "category": "Restoran", "group": "pizza hut", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NHAI*TOLL TRIP PAYMENT", "category": "Ulaşım", "group": "nhai toll", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NEFT TATA*POWER UTILITY", "category": "Fatura", "group": "tata power", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT IRCTC*UTS TRANSPORT", "category": "Ulaşım", "group": "irctc uts", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HDFC*ERGO*HEALTH PAYMENT", "category": "Sağlık", "group": "hdfc ergo health", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "INDIAN*OIL TRIP PAYMENT", "category": "Ulaşım", "group": "indian oil", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HP*GAS BILL PAYMENT", "category": "Fatura", "group": "hp gas", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS JIOSAAVN ENTERTAINMENT", "category": "Eğlence", "group": "jiosaavn", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "INDIAN*OIL RECHARGE", "category": "Ulaşım", "group": "indian oil", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS PHARMEASY PHARMA", "category": "Sağlık", "group": "pharmeasy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BOUNCE*SCOOTER TRIP PAYMENT", "category": "Ulaşım", "group": "bounce scooter", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "STAR*HEALTH*INSURANCE ONLINE", "category": "Sağlık", "group": "star health insurance", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NEFT JIO*FIBER UTILITY", "category": "Fatura", "group": "jio fiber", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIO*FIBER BILL PAYMENT", "category": "Fatura", "group": "jio fiber", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIOSAAVN IN-APP PURCHASE", "category": "Eğlence", "group": "jiosaavn", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS HALDIRAM'S RESTAURANT", "category": "Restoran", "group": "haldiram's", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BBPS HP*GAS", "category": "Fatura", "group": "hp gas", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SHELL*FUEL TRIP PAYMENT", "category": "Ulaşım", "group": "shell fuel", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIOSAAVN*MONTHLY", "category": "Eğlence", "group": "jiosaavn", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BOUNCE*SCOOTER RECHARGE", "category": "Ulaşım", "group": "bounce scooter", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HALDIRAM'S ONLINE ORDER", "category": "Restoran", "group": "haldiram's", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT NHAI*TOLL TRANSPORT", "category": "Ulaşım", "group": "nhai toll", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SWIGGY*ORDER UPI REF", "category": "Restoran", "group": "swiggy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT BOUNCE*SCOOTER TRANSPORT", "category": "Ulaşım", "group": "bounce scooter", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS HDFC*ERGO*HEALTH PHARMA", "category": "Sağlık", "group": "hdfc ergo health", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "NHAI*TOLL* RIDE", "category": "Ulaşım", "group": "nhai toll", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PHARMEASY MEDICAL", "category": "Sağlık", "group": "pharmeasy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HDFC*ERGO*HEALTH ONLINE", "category": "Sağlık", "group": "hdfc ergo health", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PHARMEASY ONLINE", "category": "Sağlık", "group": "pharmeasy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD ZOMATO FOOD", "category": "Restoran", "group": "zomato", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "BBPS TATA*POWER", "category": "Fatura", "group": "tata power", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIOSAAVN SUBSCRIPTION", "category": "Eğlence", "group": "jiosaavn", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SWIGGY FOOD DELIVERY", "category": "Restoran", "group": "swiggy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SWIGGY ONLINE ORDER", "category": "Restoran", "group": "swiggy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SHELL*FUEL* RIDE", "category": "Ulaşım", "group": "shell fuel", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PHARMEASY PAYMENT", "category": "Sağlık", "group": "pharmeasy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "GAANA*MUSIC IN-APP PURCHASE", "category": "Eğlence", "group": "gaana music", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "TATA*POWER MONTHLY BILL", "category": "Fatura", "group": "tata power", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "IRCTC*UTS RECHARGE", "category": "Ulaşım", "group": "irctc uts", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS BOUNCE*SCOOTER FUEL", "category": "Ulaşım", "group": "bounce scooter", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "SHELL*FUEL RECHARGE", "category": "Ulaşım", "group": "shell fuel", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HALDIRAM'S*ORDER UPI REF", "category": "Restoran", "group": "haldiram's", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "IRCTC*UTS TRIP PAYMENT", "category": "Ulaşım", "group": "irctc uts", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS INDIAN*OIL FUEL", "category": "Ulaşım", "group": "indian oil", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD STAR*HEALTH*INSURANCE", "category": "Sağlık", "group": "star health insurance", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD HALDIRAM'S FOOD", "category": "Restoran", "group": "haldiram's", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HP*GAS MONTHLY BILL", "category": "Fatura", "group": "hp gas", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS PIZZA*HUT RESTAURANT", "category": "Restoran", "group": "pizza hut", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "IRCTC*UTS* RIDE", "category": "Ulaşım", "group": "irctc uts", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "POS SWIGGY RESTAURANT", "category": "Restoran", "group": "swiggy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "HALDIRAM'S FOOD DELIVERY", "category": "Restoran", "group": "haldiram's", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "ZOMATO FOOD DELIVERY", "category": "Restoran", "group": "zomato", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "JIO*FIBER MONTHLY BILL", "category": "Fatura", "group": "jio fiber", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD PIZZA*HUT FOOD", "category": "Restoran", "group": "pizza hut", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "PIZZA*HUT*ORDER UPI REF", "category": "Restoran", "group": "pizza hut", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "ZOMATO*ORDER UPI REF", "category": "Restoran", "group": "zomato", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}
+{"description": "DEBIT CARD SWIGGY FOOD", "category": "Restoran", "group": "swiggy", "source": "bipin2/transaction-categorization", "synthetic": "True", "split": "test"}

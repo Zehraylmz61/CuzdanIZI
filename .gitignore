@@ -1,0 +1,107 @@
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Datasets
+data/*
+!data/.gitkeep
+!data/catalog.json
+!data/product_aliases.json
+!data/receipt_aliases.json
+!data/SOURCES.md
+!data/knowledge/
+!data/evaluation/
+!data/training/
+
+# Model weights
+models/*
+!models/.gitkeep
+!models/classifier.joblib
+!models/anomaly.joblib
+!models/ocr-adaptation-v7/
+models/ocr-adaptation-v7/*
+!models/ocr-adaptation-v7/deployment.json
+!models/ocr-adaptation-v7/inference/
+!models/lora/
+models/lora/*
+!models/lora/adapter_config.json
+!models/lora/adapter_model.safetensors
+!models/lora/added_tokens.json
+!models/lora/merges.txt
+!models/lora/README.md
+!models/lora/special_tokens_map.json
+!models/lora/tokenizer.json
+!models/lora/tokenizer_config.json
+!models/lora/vocab.json
+
+# Reports and generated outputs
+reports/*
+!reports/.gitkeep
+outputs/
+runs/
+checkpoints/
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Docker generated data
+docker-data/
+docker-volumes/
+volumes/
+*.tar
+*.tar.gz
+
+# Database files
+runtime/
+backups/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+postgres_data/
+mysql_data/
+redis_data/
+
+# Large ML files
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.onnx
+*.safetensors
+!models/lora/adapter_model.safetensors
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

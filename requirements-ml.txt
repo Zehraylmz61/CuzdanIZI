@@ -1,0 +1,7 @@
+-r requirements.txt
+torch==2.6.0
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+sentence-transformers==4.1.0
+matplotlib==3.10.1
